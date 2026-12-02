@@ -1,13 +1,13 @@
 {
-  "version": "1.20.7",
-  "published": "2026-11-25",
-  "notes": "Fixed stale drive details and test results after swapping drives (Windows storage cache refresh, results forgotten when a different drive takes the same number, Windows plug/unplug notifications).",
+  "version": "1.21.0",
+  "published": "2026-12-02",
+  "notes": "Hard drives read the way each maker means them (Seagate, WD, HGST, Toshiba, Samsung, Fujitsu, Maxtor), CMR/SMR detection, conveyance self-test, recommended test order per drive type.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope.exe",
-  "sha256": "3d57880e99392957051635a77eb292f56beb560780f1e66a9683fad82bcd18f5",
-  "size": 8900608,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.20.7",
-  "setup_sha256": "a6247e731d4081f448696fab8f9733e1353942a6579b9d51b23bc6afb2ac5edc",
-  "setup_size": 3043710,
+  "sha256": "2473582d812fa33f3724b35a7a9ec1ae217b86eedfc812664449ddd1745cab8a",
+  "size": 8941056,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.21.0",
+  "setup_sha256": "596e69922b7325859f53fedc2b04bf139277a6a6930a096697aea50e20ef1ab3",
+  "setup_size": 3052971,
   "page": "https://github.com/Dialsoft/drivescope-releases#readme",
   "manual": "https://dialsoft.com/drivescope/manual/"
 }

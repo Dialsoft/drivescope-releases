@@ -3,6 +3,25 @@
 Versions follow MAJOR.MINOR.PATCH. The version lives in the `VERSION` file; `build.sh` writes it into the
 exe (Properties › Details), the manifest and the app footer, together with a build date/time stamp.
 
+## 1.21.0 — 2026-12-02
+- **Hard drives read the way each maker means them.** S.M.A.R.T. only standardizes attribute numbers; the raw
+  values are maker-specific. DriveScope now knows Seagate, Western Digital, HGST/Hitachi, Toshiba, Samsung and
+  older Fujitsu and Maxtor drives: maker names and explanations for each attribute, and packed values unpacked –
+  e.g. a Seagate's "Raw read error rate 213,456,789" now reads **"0 errors (in 213,456,789 reads)"**; command
+  timeouts split into total / over 5 s / over 7.5 s; temperature with the **lifetime lowest and highest**;
+  power-on time kept in minutes or seconds (old Maxtor/Fujitsu) converted to hours; data written/read in TB;
+  head flying hours. Hover a value to see the number as stored.
+- **Hard-drive warning signs flagged:** spin retries (motor/power), end-to-end errors, load/unload cycles near
+  the 300,000 rating, helium leaking (helium drives), many long command timeouts.
+- **CMR or SMR?** The drive details show the recording type – from the drive itself when it says, or from the
+  makers' published SMR model lists (WD Red EFAX, Seagate Barracuda DM004/DM008/LM0xx, Toshiba P300/DT02/MQ04…).
+  SMR drives get a "tell the buyer" tag; it's also on the report. Spindle speed (RPM) is shown too.
+- **New: conveyance self-test** for drives that have it (mostly hard drives) – a few minutes' check for damage
+  from shipping.
+- **Recommended order of tests now depends on the drive:** a hard-drive order (look first → conveyance → short
+  self-test → Quick test → extended self-test → Full scan → overwrite if there are pending sectors → erase →
+  final check and label) and an SSD order.
+
 ## 1.20.7 — 2026-11-25
 - **Fixed: after swapping drives, DriveScope could show the previous drive's details or test results** until it
   was restarted. Three causes, all fixed:
