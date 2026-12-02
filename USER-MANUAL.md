@@ -116,6 +116,37 @@ The result shows under **Life remaining**:
 - **⚠ Life value doubtful:** the drive's own value can't be right. DriveScope shows its estimate instead, on the screen, label and report (marked “est.”), with the drive's claim next to it. If there's no erase count to estimate from, it shows “?% (counter stuck)” instead of a misleading 100%.
 - **≈ Life estimated:** the drive doesn't report life at all, so this is the estimate.
 
+### Hard drives: maker-specific readings
+
+![Seagate S.M.A.R.T. values unpacked](https://dialsoft.com/drivescope/img/hdd-smart.jpg)
+
+A Seagate's packed values, read the way Seagate means them.
+
+S.M.A.R.T. only standardizes the attribute *numbers*. What the raw values mean is up to each maker, so read the same way for every drive they're often nonsense. The classic case is a healthy Seagate showing “Raw read error rate 213,456,789”, because Seagate packs the number of reads and the number of errors into one value. DriveScope knows the main hard-drive makers (**Seagate, Western Digital, HGST/Hitachi, Toshiba, Samsung**, and older **Fujitsu** and **Maxtor**). For each one, it:
+
+- gives each attribute the maker's name and an explanation;
+- unpacks packed values: Seagate error rates (“0 errors (in 213,456,789 reads)”), command timeouts (total, over 5 s, over 7.5 s), temperature with the **lifetime lowest and highest**;
+- converts power-on time that old drives keep in minutes or seconds into hours, and shows data written and read in TB;
+- flags hard-drive warning signs: spin retries (worn motor or weak power), end-to-end errors, load/unload cycles near the 300,000 most drives are rated for, helium leaking (helium drives), and many long command timeouts.
+
+Hover a raw value to see the number exactly as the drive stores it. Drives from other makers keep the standard reading.
+
+**CMR or SMR?** The details show the **Recording** type. *CMR* (conventional) drives write at full speed all the time. *SMR* (shingled) drives overlap their tracks to fit more data. They're fine for reading and occasional writing, but sustained writes slow to a crawl, and they're unsuitable for RAID and NAS. DriveScope takes this from the drive itself when the drive says, otherwise from the makers' published SMR model lists. SMR drives get a **tell the buyer** tag, and it's on the report. Spindle speed (RPM) is shown too.
+
+**Conveyance self-test:** some drives, mostly hard drives, have a few-minute self-test that checks for damage from shipping. Its button appears in the Self-test box when the drive has it. Run it first on a drive that arrived by mail.
+
+**Recommended order for a hard drive** (also in the Test panel; it switches to the SSD order for SSDs):
+
+1. **Look before testing:** reallocated, pending and uncorrectable sectors should be 0. Note the power-on hours, and check FARM on a Seagate. If it's already FAILED or the bad-sector count is rising, stop here.
+2. **Conveyance self-test** (if available).
+3. **Short self-test** (about 2 minutes).
+4. **Quick test** (about 1 minute).
+5. **Extended self-test** (hours; leave the drive alone).
+6. **Full surface scan** (hours; response times show weak spots).
+7. **If there are pending sectors:** run Overwrite + verify. Afterwards pending should be 0 and reallocated shouldn't keep growing. If it keeps climbing, the drive is failing.
+8. **Erase or Prepare for sale.**
+9. **Final check, then the label:** “Since intake” should show nothing got worse.
+
 ### Seagate FARM check: used drives sold as new
 
 ![Seagate FARM log showing History altered](https://dialsoft.com/drivescope/img/farm.jpg)
@@ -408,6 +439,8 @@ Uninstalling never deletes test reports, and asks before removing settings and h
 | NIST Clear / Purge | Erase levels from the US standard NIST SP 800-88: Clear protects against normal recovery tools; Purge also against lab recovery. |
 | HPA | Host Protected Area: capacity hidden from the computer, sometimes used by laptop makers for recovery tools. |
 | Erase count / P/E cycles | How many times the flash blocks have been erased and rewritten. Flash wears out after a rated number of these cycles, so this is the most direct measure of an SSD's wear. |
+| CMR / SMR | Conventional / shingled magnetic recording. SMR hard drives overlap their tracks for more capacity and write much more slowly under sustained load. |
+| Conveyance self-test | A short built-in test some drives have, made to catch damage from shipping. |
 | FARM | Field Access Reliability Metrics: a second set of lifetime counters inside Seagate hard drives that S.M.A.R.T. reset tools don't touch. |
 | Response time, P95 / P99 | How long a single read takes. “95 % within 3.4 ms” (P95) means 95 out of every 100 reads were at least that fast. The slowest 1 % shows weak spots that averages hide. |
 | Q8T1, Q32T16… | Benchmark load: Q = requests waiting in the queue, T = threads. Q1T1 is one request at a time (everyday use); high Q×T is the heavy load that rated speeds are measured with. |
