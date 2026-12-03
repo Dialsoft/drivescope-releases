@@ -3,6 +3,15 @@
 Versions follow MAJOR.MINOR.PATCH. The version lives in the `VERSION` file; `build.sh` writes it into the
 exe (Properties › Details), the manifest and the app footer, together with a build date/time stamp.
 
+## 1.22.0 — 2026-12-03
+- **New: tabs by type of drive – mSATA · SATA HD · M.2 · 2.5" SSD · USB · All.** Each tab lists only that kind
+  of drive (with a count), and the drive page only shows the tools that apply to it: hard drives don't show
+  TRIM, the sustained-write (SSD cache) test or the fake-capacity check; USB sticks and memory cards don't show
+  S.M.A.R.T., self-tests or the health history; SSDs don't show hard-drive-only items. When you plug a drive in,
+  its tab opens by itself. A drive's tab is what the drive is, not how it's connected: an mSATA in a USB adapter
+  is under mSATA (its adapter details are still on its page); USB is for sticks and memory cards.
+- The Connection panel no longer marks "Life remaining" as missing on hard drives (they don't wear like flash).
+
 ## 1.21.0 — 2026-12-02
 - **Hard drives read the way each maker means them.** S.M.A.R.T. only standardizes attribute numbers; the raw
   values are maker-specific. DriveScope now knows Seagate, Western Digital, HGST/Hitachi, Toshiba, Samsung and

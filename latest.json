@@ -1,13 +1,13 @@
 {
-  "version": "1.21.0",
-  "published": "2026-12-02",
-  "notes": "Hard drives read the way each maker means them (Seagate, WD, HGST, Toshiba, Samsung, Fujitsu, Maxtor), CMR/SMR detection, conveyance self-test, recommended test order per drive type.",
+  "version": "1.22.0",
+  "published": "2026-12-03",
+  "notes": "New tabs by type of drive (mSATA, SATA HD, M.2, 2.5in SSD, USB, All), each showing only the tools that apply to that kind of drive.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope.exe",
-  "sha256": "2473582d812fa33f3724b35a7a9ec1ae217b86eedfc812664449ddd1745cab8a",
-  "size": 8941056,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.21.0",
-  "setup_sha256": "596e69922b7325859f53fedc2b04bf139277a6a6930a096697aea50e20ef1ab3",
-  "setup_size": 3052971,
+  "sha256": "a531417f50b303d0c6c853cf398edf3d2aa4af32c1dc48672f375720b7009d13",
+  "size": 8946688,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.22.0",
+  "setup_sha256": "1ad3248fd4bf16e8d96ec7dfab9ef8a6954470d55dc4ad12758ba28658c860e5",
+  "setup_size": 3053788,
   "page": "https://github.com/Dialsoft/drivescope-releases#readme",
   "manual": "https://dialsoft.com/drivescope/manual/"
 }
