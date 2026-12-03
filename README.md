@@ -4,7 +4,7 @@ Drive tester for Windows by Dialsoft LLC (theITguy.com). Tests SSDs, hard drives
 
 ## Download
 
-Current version: **1.21.0** · Windows 10 or 11, 64-bit. Both downloads are the same program; pick one:
+Current version: **1.22.0** · Windows 10 or 11, 64-bit. Both downloads are the same program; pick one:
 
 | | |
 |---|---|
@@ -28,7 +28,9 @@ DriveScope checks this page a few seconds after it starts and every 6 hours, and
 
 ## What's new
 
-See [CHANGELOG.md](CHANGELOG.md) for every version. Latest (1.21.0):
+See [CHANGELOG.md](CHANGELOG.md) for every version. Latest (1.22.0):
+
+- **Tabs by type of drive** (mSATA · SATA HD · M.2 · 2.5" SSD · USB · All) – each shows only the tools that apply to that kind of drive; the tab of a drive you plug in opens by itself.
 
 - **Hard drives read the way each maker means them** (Seagate, WD, HGST, Toshiba, Samsung, Fujitsu, Maxtor), **CMR/SMR** detection, **conveyance self-test**, and a recommended test order for hard drives and SSDs.
 

@@ -62,6 +62,18 @@ Every drive shows its Windows disk number, model, size and type, plus small colo
 
 Click a drive to select it. DriveScope never selects disk 0 or the boot drive on its own.
 
+### Tabs by type of drive
+
+![Drive-type tabs](https://dialsoft.com/drivescope/img/tabs.jpg)
+
+Across the top are tabs for each kind of drive: **mSATA · SATA HD · M.2 · 2.5" SSD · USB · All**, each with the number of drives connected. A tab lists only that kind of drive, and the drive page shows only the tools that apply to it:
+
+- **SATA HD** (hard drives): S.M.A.R.T. read the way the maker means it, Seagate FARM, CMR/SMR, conveyance self-test, surface scan. No TRIM, SSD-cache test or fake-capacity check.
+- **mSATA, M.2, 2.5" SSD**: life check, TRIM, sustained-write (cache) test, fake-capacity check, self-tests.
+- **USB** (sticks and memory cards): fake-capacity check, speed and surface tests. No S.M.A.R.T., self-tests or health history, because they don't have them.
+
+When you plug a drive in, its tab opens by itself. A drive's tab is what the drive *is*, not how it's connected. An mSATA in a USB adapter is under **mSATA**, and its adapter details (chip, S.M.A.R.T. and TRIM access, ⏏ Safely remove) are still on its page. **All** shows every drive.
+
 ## 3. Safety: how your drives are protected
 
 - **The boot drive is locked.** The drive Windows runs from (and any drive holding Windows) can be tested and read, but DriveScope never writes to it, erases it or changes its partitions. Its erase and partition buttons don't appear.
