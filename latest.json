@@ -1,13 +1,13 @@
 {
-  "version": "1.22.1",
+  "version": "1.23.0",
   "published": "2026-12-07",
-  "notes": "Cancel button in every running tool box and in the floating running box; asks first and says what stopping leaves behind.",
+  "notes": "Drive page split into sections (Overview, Health, Tests, Erase & Sell, Label) with a summary bar; less-used tools folded under More tools.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope.exe",
-  "sha256": "789cf4473390e75ec14fa8e2647549c33b27467bd0480641fe21e7fee9f9b61a",
-  "size": 8950784,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.22.1",
-  "setup_sha256": "016ccf1616ab3b056a1d686a9eb3f786005719572196529cf7b0231c6eb7359f",
-  "setup_size": 3055346,
+  "sha256": "dcb162e07e36a541129111094037ca3ec4d47c2f26d1e3b0f166fb9c0f982f5c",
+  "size": 8957952,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.23.0",
+  "setup_sha256": "dbccb82cfdcb9282692491cd67f9f58ce45492a637ae8c785a75d420000a0104",
+  "setup_size": 3056615,
   "page": "https://github.com/Dialsoft/drivescope-releases#readme",
   "manual": "https://dialsoft.com/drivescope/manual/"
 }

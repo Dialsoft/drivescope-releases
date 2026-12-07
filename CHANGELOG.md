@@ -3,6 +3,20 @@
 Versions follow MAJOR.MINOR.PATCH. The version lives in the `VERSION` file; `build.sh` writes it into the
 exe (Properties › Details), the manifest and the app footer, together with a build date/time stamp.
 
+## 1.23.0 — 2026-12-07
+- **The drive page is split into sections – Overview · Health · Tests · Erase & Sell · Label – one screen
+  each instead of one long scroll.** A bar at the top shows the drive's name, health, life, hours, temperature
+  and a ⏏ Remove button, and stays in view. A green dot marks the section where something is running; clicking
+  the floating "running" box (or any link to a tool) opens the right section by itself. DriveScope remembers
+  the section you're in when you switch drives.
+  - Overview: connection, USB adapter details, drive details.
+  - Health: S.M.A.R.T., temperature & health history, error and self-test logs, complete drive information.
+  - Tests: recommended order, Quick test, Full scan, fake-capacity check, self-tests, benchmark; the
+    less-used tools (sustained write, surface graph, burn-in, data refresh, TRIM, performance history) are
+    folded under **More tools** and open by themselves when one of them is running.
+  - Erase & Sell: secure erase, partitions & Prepare for sale, resale checklist.
+  - Label: preview, printing and settings.
+
 ## 1.22.1 — 2026-12-07
 - **✖ Cancel is now everywhere a job runs:** at the top of the running tool's own box (Erase, Fake capacity
   check, Benchmark, Self-test, Burn-in…), in the floating "running" box at the bottom right (always visible,
