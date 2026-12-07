@@ -3,6 +3,13 @@
 Versions follow MAJOR.MINOR.PATCH. The version lives in the `VERSION` file; `build.sh` writes it into the
 exe (Properties › Details), the manifest and the app footer, together with a build date/time stamp.
 
+## 1.22.1 — 2026-12-07
+- **✖ Cancel is now everywhere a job runs:** at the top of the running tool's own box (Erase, Fake capacity
+  check, Benchmark, Self-test, Burn-in…), in the floating "running" box at the bottom right (always visible,
+  one per drive) and next to the test buttons as before. Cancelling asks first and says what it leaves behind
+  (e.g. a stopped erase leaves the drive only partly erased). Erases the drive's own firmware performs (SATA
+  Secure Erase, crypto erase, sanitize) can't be stopped once started – their button says so instead.
+
 ## 1.22.0 — 2026-12-03
 - **New: tabs by type of drive – mSATA · SATA HD · M.2 · 2.5" SSD · USB · All.** Each tab lists only that kind
   of drive (with a count), and the drive page only shows the tools that apply to it: hard drives don't show
