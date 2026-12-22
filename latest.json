@@ -1,13 +1,13 @@
 {
-  "version": "1.24.0",
+  "version": "1.24.1",
   "published": "2026-12-22",
-  "notes": "New drives show up almost at once, even while others are being tested. New Deeper health readings (lifetime counters, cable errors, bad-sector map, NVMe heat). Fixes for stuck scans, life history and USB docks.",
+  "notes": "Docked drives show up reliably again. Updates now install by themselves, with a start check first and the old version put back if the new one stops. A log file for problems.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope.exe",
-  "sha256": "804176d218239be8d47687930ddd05562155c434b175c98875f5d739454c9a61",
-  "size": 9991168,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.24.0",
-  "setup_sha256": "18346b35ed2ce4981cd9e90bbbc5f5b2d23e6bc6461c54248f7be4fb7da38e7a",
-  "setup_size": 3411323,
+  "sha256": "9bb88bd510f795331ce0fb4b3d4706143aa9a0d94a53c4a0692f303dd5bfd478",
+  "size": 10024960,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.24.1",
+  "setup_sha256": "c513510dc96668152f09c6dfbe6cacb31b38e9b0c154a77b4985d93de0d83be3",
+  "setup_size": 3418083,
   "page": "https://github.com/Dialsoft/drivescope-releases#readme",
   "manual": "https://dialsoft.com/drivescope/manual/"
 }

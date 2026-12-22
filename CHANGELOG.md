@@ -3,6 +3,19 @@
 Versions follow MAJOR.MINOR.PATCH. The version lives in the `VERSION` file; `build.sh` writes it into the
 exe (Properties › Details), the manifest and the app footer, together with a build date/time stamp.
 
+## 1.24.1 — 2026-12-22
+- **Updates now install by themselves**, a few seconds after DriveScope starts or at its 6-hourly check, and never during
+  a test or erase. To switch it off, uncheck "Install updates automatically" under the drive list.
+- Fixed: a drive in a dock could stay invisible although Windows showed it. DriveScope reacted so quickly that the dock
+  couldn't yet say how big the drive was, and it was then taken for an empty card reader.
+- Fixed: a dock or adapter that hangs could hold up the whole scan. Every step now has a time limit.
+- The extra "Deeper health" logs are no longer read through USB adapters unless you switch that on: some adapters
+  disconnect when asked for them. Drives inside the PC still get them.
+- When other tabs hold drives you don't see, the list now says so, with a "show all" link.
+- Safer updates: the new version must first prove it can start on this PC, and the running one only closes when the new
+  one takes over. If the new one stops, the old one is put back.
+- New: drivescope-log.txt (starts, updates, scans) and drivescope-crash.txt, next to the settings.
+
 ## 1.24.0 — 2026-12-22
 - **A newly connected drive shows up almost at once.** DriveScope reacts the moment Windows reports it, reads only
   that drive, and shows its name, health, life and hours while Windows is still working out the partitions. Before,
