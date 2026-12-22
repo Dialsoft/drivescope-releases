@@ -4,7 +4,7 @@ Drive tester for Windows by Dialsoft LLC (theITguy.com). Tests SSDs, hard drives
 
 ## Download
 
-Current version: **1.23.0** · Windows 10 or 11, 64-bit. Both downloads are the same program; pick one:
+Current version: **1.24.0** · Windows 10 or 11, 64-bit. Both downloads are the same program; pick one:
 
 | | |
 |---|---|
@@ -28,20 +28,8 @@ DriveScope checks this page a few seconds after it starts and every 6 hours, and
 
 ## What's new
 
-See [CHANGELOG.md](CHANGELOG.md) for every version. Latest (1.22.0):
+See [CHANGELOG.md](CHANGELOG.md) for every version. Latest (1.24.0):
 
-- **Tabs by type of drive** (mSATA · SATA HD · M.2 · 2.5" SSD · USB · All) – each shows only the tools that apply to that kind of drive; the tab of a drive you plug in opens by itself.
-
-- **Hard drives read the way each maker means them** (Seagate, WD, HGST, Toshiba, Samsung, Fujitsu, Maxtor), **CMR/SMR** detection, **conveyance self-test**, and a recommended test order for hard drives and SSDs.
-
-- **⏏ Safely remove** for USB drives (mSATA/M.2 adapters, docks, sticks), and mSATA drives recognized automatically.
-- **⏻ Power button:** shut down or restart the PC from the DriveScope page – for drives in an internal M.2/SATA slot – now, or when the running test finishes.
-- **Seagate FARM check:** catches used Seagate drives whose S.M.A.R.T. hours were reset to sell them as new.
-- **Response-time analysis:** every read of a scan is timed; weak spots the drive has to retry are flagged even when nothing fails.
-- **Full surface scan options:** passes, scan a range, resume a cancelled scan.
-- **Temperature & health history** graphs (24 hours / 7 days / all).
-- **Benchmark options** like CrystalDiskMark: profiles, runs, random or zero data, 70/30 mix.
-- **Erase patterns:** zeros, random, or random then zeros.
-
----
-© Dialsoft LLC. Built with Claude. QR codes by QR Code Generator for JavaScript © Kazuhiko Arase (MIT license).
+- A newly connected drive shows up almost at once, even while other drives are being tested.
+- New Health → Deeper health readings: lifetime counters, cable and dock errors, a map of unreadable sectors, NVMe heat slowdowns.
+- Fixes for scans that got stuck, the life % history of cheap SSDs, and health checks in USB docks.
