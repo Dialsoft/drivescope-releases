@@ -3,6 +3,26 @@
 Versions follow MAJOR.MINOR.PATCH. The version lives in the `VERSION` file; `build.sh` writes it into the
 exe (Properties › Details), the manifest and the app footer, together with a build date/time stamp.
 
+## 1.24.0 — 2026-12-22
+- **A newly connected drive shows up almost at once.** DriveScope reacts the moment Windows reports it, reads only
+  that drive, and shows its name, health, life and hours while Windows is still working out the partitions. Before,
+  it waited up to 4 seconds, re-read every drive, and showed nothing until the slowest one had answered.
+- **New drives are picked up while other drives are being tested.** Drives under test are left alone.
+- Until a new drive is completely known, its tests, erase and label are locked, on screen and in the program itself.
+- **New: Health → Deeper health.** Extra logs, only read, never changed:
+  - SATA: standard lifetime counters (hours, data written, wear, hottest temperature), errors on the cable or dock,
+    and a map of where the unreadable sectors are.
+  - NVMe: heat slowdowns, separate temperature sensors, stored firmware versions, space the drive thinks is in use.
+  - The standard wear and hours counters are used as a second opinion on life % and on reset hours.
+- New settings: "Read extra drive logs" and "Stop waiting for Windows after … seconds".
+- Fixed: a failing drive could leave DriveScope on "Scanning…" forever.
+- Fixed: the temperature and health history used the uncorrected life % for cheap SSDs such as Dogfish.
+- Fixed: SATA drives in a USB dock are now asked for their own pass/fail verdict.
+- Fixed: the Seagate FARM check was skipped in docks that show their own name instead of the drive's.
+- Fixed: SATA drives inside the PC could show the PC's own SATA controller as the drive's chip.
+- Fixed: DriveScope could fail to recognize administrator rights when Windows' Server service was switched off.
+- The screen no longer switches to another drive while a question is open.
+
 ## 1.23.0 — 2026-12-07
 - **The drive page is split into sections – Overview · Health · Tests · Erase & Sell · Label – one screen
   each instead of one long scroll.** A bar at the top shows the drive's name, health, life, hours, temperature
