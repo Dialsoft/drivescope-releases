@@ -4,7 +4,7 @@ Drive tester for Windows by Dialsoft LLC (theITguy.com). Tests SSDs, hard drives
 
 ## Download
 
-Current version: **1.24.0** · Windows 10 or 11, 64-bit. Both downloads are the same program; pick one:
+Current version: **1.24.1** · Windows 10 or 11, 64-bit. Both downloads are the same program; pick one:
 
 | | |
 |---|---|
@@ -28,8 +28,10 @@ DriveScope checks this page a few seconds after it starts and every 6 hours, and
 
 ## What's new
 
-See [CHANGELOG.md](CHANGELOG.md) for every version. Latest (1.24.0):
+See [CHANGELOG.md](CHANGELOG.md) for every version. Latest (1.24.1):
 
+- Docked drives show up reliably again, and a hanging dock no longer holds up the scan.
+- Updates install by themselves, with a start check first; the old version is put back if the new one stops.
 - A newly connected drive shows up almost at once, even while other drives are being tested.
 - New Health → Deeper health readings: lifetime counters, cable and dock errors, a map of unreadable sectors, NVMe heat slowdowns.
 - Fixes for scans that got stuck, the life % history of cheap SSDs, and health checks in USB docks.
