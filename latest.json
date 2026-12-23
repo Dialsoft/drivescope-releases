@@ -1,13 +1,13 @@
 {
-  "version": "1.24.1",
+  "version": "1.24.2",
   "published": "2026-12-22",
-  "notes": "Docked drives show up reliably again. Updates now install by themselves, with a start check first and the old version put back if the new one stops. A log file for problems.",
+  "notes": "Fixes a crash with some low-cost SSDs such as Dogfish, whose error log is garbled. One bad drive can no longer take DriveScope down while drives are being read.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope.exe",
-  "sha256": "9bb88bd510f795331ce0fb4b3d4706143aa9a0d94a53c4a0692f303dd5bfd478",
-  "size": 10024960,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.24.1",
-  "setup_sha256": "c513510dc96668152f09c6dfbe6cacb31b38e9b0c154a77b4985d93de0d83be3",
-  "setup_size": 3418083,
+  "sha256": "62d59c5af4517192aaf3ffa70bba4cc4cb1066047b97d2d07b09a48914abcccb",
+  "size": 10034688,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.24.2",
+  "setup_sha256": "8299243a6d64193dc9642930238a22b684ffc8e23a36fe35dd6355ee50ece341",
+  "setup_size": 3420638,
   "page": "https://github.com/Dialsoft/drivescope-releases#readme",
   "manual": "https://dialsoft.com/drivescope/manual/"
 }

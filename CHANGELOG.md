@@ -3,6 +3,13 @@
 Versions follow MAJOR.MINOR.PATCH. The version lives in the `VERSION` file; `build.sh` writes it into the
 exe (Properties › Details), the manifest and the app footer, together with a build date/time stamp.
 
+## 1.24.2 — 2026-12-22
+- **Fixed: DriveScope crashed on some low-cost SSDs** (found on a Dogfish 120 GB mSATA). Their error log is garbled, and
+  DriveScope read past its end. Such a log is now ignored, with a note.
+- A drive that answers with nonsense can no longer take DriveScope down while drives are being read: the problem is
+  written to drivescope-log.txt and the other drives carry on.
+- The new pass/fail question for SATA drives in USB docks is only asked when "Also through USB adapters and docks" is on.
+
 ## 1.24.1 — 2026-12-22
 - **Updates now install by themselves**, a few seconds after DriveScope starts or at its 6-hourly check, and never during
   a test or erase. To switch it off, uncheck "Install updates automatically" under the drive list.
