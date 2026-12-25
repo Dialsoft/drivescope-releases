@@ -4,11 +4,11 @@ Drive tester for Windows by Dialsoft LLC (theITguy.com). Tests SSDs, hard drives
 
 ## Download
 
-Current version: **1.24.2** · Windows 10 or 11, 64-bit. Both downloads are the same program; pick one:
+Current version: **1.24.3** · Windows 10 or 11, 64-bit. Both downloads are the same program; pick one:
 
 | | |
 |---|---|
-| **[⬇ Installer – DriveScope-Setup.exe](https://github.com/Dialsoft/drivescope-releases/raw/main/DriveScope-Setup.exe)** (recommended) | Installs just for you (no administrator password needed to install), adds Start menu and Desktop shortcuts and an uninstaller. Settings go in `%AppData%\DriveScope`, test reports in `Documents\DriveScope Reports`. |
+| **[⬇ Installer – DriveScope-Setup.exe](https://github.com/Dialsoft/drivescope-releases/raw/main/DriveScope-Setup.exe)** (recommended) | Installs in Program Files for everyone who uses the PC (Windows asks for administrator permission), adds Start menu and Desktop shortcuts and an uninstaller. Settings go in `%AppData%\DriveScope`, test reports in `Documents\DriveScope Reports`. |
 | **[⬇ Portable – DriveScope.exe](https://github.com/Dialsoft/drivescope-releases/raw/main/DriveScope.exe)** | No installation: save it in a folder you can write to (Desktop, `C:\Tools` or a USB stick – not Program Files) and double-click it. Settings and reports stay next to the file. |
 
 - If Windows shows **“Windows protected your PC”**, click **More info → Run anyway**.
@@ -28,8 +28,9 @@ DriveScope checks this page a few seconds after it starts and every 6 hours, and
 
 ## What's new
 
-See [CHANGELOG.md](CHANGELOG.md) for every version. Latest (1.24.2):
+See [CHANGELOG.md](CHANGELOG.md) for every version. Latest (1.24.3):
 
+- New installer with the animated Dialsoft logo. It installs for everyone who uses the PC and takes over from the earlier installer, keeping settings and reports.
 - Fixed a crash with some low-cost SSDs (such as Dogfish) whose error log is garbled.
 - Docked drives show up reliably again, and a hanging dock no longer holds up the scan.
 - Updates install by themselves, with a start check first; the old version is put back if the new one stops.

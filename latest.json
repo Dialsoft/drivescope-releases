@@ -1,13 +1,13 @@
 {
-  "version": "1.24.2",
-  "published": "2026-12-22",
-  "notes": "Fixes a crash with some low-cost SSDs such as Dogfish, whose error log is garbled. One bad drive can no longer take DriveScope down while drives are being read.",
+  "version": "1.24.3",
+  "published": "2026-12-25",
+  "notes": "• New installer with the animated Dialsoft logo, installed for everyone who uses the PC\n• Release notes of every version are built in (bottom of the page)",
   "exe": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope.exe",
-  "sha256": "62d59c5af4517192aaf3ffa70bba4cc4cb1066047b97d2d07b09a48914abcccb",
-  "size": 10034688,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.24.2",
-  "setup_sha256": "8299243a6d64193dc9642930238a22b684ffc8e23a36fe35dd6355ee50ece341",
-  "setup_size": 3420638,
+  "sha256": "fa3470ffc3c468829c65296fc24580ff17468658cca145e536cb149df00bd6c6",
+  "size": 10089472,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/drivescope-releases/main/DriveScope-Setup.exe?v=1.24.3",
+  "setup_sha256": "d52f37680800d8b971886b195a34fd343423a056db7ae8d1eb9b5875f51000a5",
+  "setup_size": 3570284,
   "page": "https://github.com/Dialsoft/drivescope-releases#readme",
   "manual": "https://dialsoft.com/drivescope/manual/"
 }

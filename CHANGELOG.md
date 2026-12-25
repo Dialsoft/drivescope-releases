@@ -3,6 +3,14 @@
 Versions follow MAJOR.MINOR.PATCH. The version lives in the `VERSION` file; `build.sh` writes it into the
 exe (Properties › Details), the manifest and the app footer, together with a build date/time stamp.
 
+## 1.24.3 — 2026-12-25
+- **New installer** with the animated Dialsoft logo, the same as the other Dialsoft programs: live checks of the folder,
+  a progress bar with details, and the next steps at the end. The uninstaller has the same look.
+- DriveScope now installs in Program Files for everyone who uses the PC. A copy from the earlier installer is replaced;
+  its settings, drive history and reports are kept.
+- Setup never closes DriveScope while a test or erase is running. It asks you to wait instead.
+- The release notes of every version are built in: click "Release notes" at the bottom of the page.
+
 ## 1.24.2 — 2026-12-22
 - **Fixed: DriveScope crashed on some low-cost SSDs** (found on a Dogfish 120 GB mSATA). Their error log is garbled, and
   DriveScope read past its end. Such a log is now ignored, with a note.
